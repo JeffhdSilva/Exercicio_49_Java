@@ -35,3 +35,19 @@ O sistema possui uma interface gráfica desenvolvida com **Java Swing (JFrame)**
 ---
 
 ## 🧠 Fórmula utilizada
+
+F = C × 1.8 + 32
+
+
+Onde:
+- C = Celsius
+- F = Fahrenheit
+
+---
+
+## 🛠 Tecnologias utilizadas
+
+- Java
+- Swing (JFrame, JButton, JTextField)
+- POO (Programação Orientada a Objetos)
+- NetBeans (ou IDE compatível)
